@@ -1,0 +1,29 @@
+class Product:
+    def __init__(self, name, model, color):
+        self.name = name
+        self.model = model
+        self.color = color
+
+    def __str__(self):
+        return f"{self.name} --- {self.model} --- {self.color}"
+
+
+class Power(Product):
+    def __init__(self, name, model, color, horsepower, engine):
+        super().__init__(name, model, color)
+        self.horsepower = horsepower
+        self.engine = engine
+
+    def __str__(self):
+        return f"{self.name} --- {self.model} --- {self.color} --- {self.horsepower} --- {self.engine}"
+
+
+p1 = Product("lamborghini", "aventador", "black")
+p2 = Power("lamborghini", "aventador", "black", "1000000", "v12")
+p3 = Product("paykan", "javanan", "white")
+p4 = Power("paykan", "javanan", "white", "5000000", "dolox")
+
+print(p1)
+print(p2)
+print(p3)
+print(p4)
